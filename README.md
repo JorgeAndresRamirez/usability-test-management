@@ -358,7 +358,7 @@ Proyecto de autor personal. Puedes usarlo, adaptarlo y redistribuirlo según los
 
 ## Créditos
 
-**Autor:** Jorge Andrés Ramírez Sierra — Ingeniero de Software, Máster en Diseño de Experiencia de Usuario (Colombia)
+**Autor:** Jorge Andrés Ramírez Sierra — Ingeniero de Software, Máster en Diseño de Experiencia de Usuario (en curso) (Colombia)
 
 - [LinkedIn](https://www.linkedin.com/in/jorge-andres-ramirez-sierra/)
 - [GitHub](https://github.com/JorgeAndresRamirez)
